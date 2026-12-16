@@ -635,3 +635,17 @@ body.dock-on { padding-bottom: 72px; }
   .dock-x { top: 50%; transform: translateY(-50%); width: 30px; height: 30px; }
   body.dock-on { padding-bottom: 64px; }
 }
+
+/* 2026-12-16 하단 배너 아주 살짝 키움 (너무 얇아 잘 안 보인다는 의견) */
+.dock-in { padding: 14px 44px 14px 0; }
+.dock-label { font-size: 13px; }
+.dock-main { font-size: 18px; }
+.dock-sub { margin-top: 2px; font-size: 14px; }
+.dock-act .cbtn { min-height: 50px; font-size: 16px; }
+body.dock-on { padding-bottom: 88px; }
+@media (max-width: 900px) {
+  .dock-in { padding: 11px 32px 11px 0; }
+  .dock-main { font-size: 15px; }
+  .dock-act .cbtn { min-height: 46px; padding: 0 16px; font-size: 15px; }
+  body.dock-on { padding-bottom: 72px; }
+}
